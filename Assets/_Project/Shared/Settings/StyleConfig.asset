@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d86d67cf382563442a3a6e8d1d340089, type: 3}
+  m_Name: StyleConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CoachChess.Settings.StyleConfig
+  deepBackground: {r: 0.039, g: 0.055, b: 0.078, a: 1}
+  surface: {r: 0.078, g: 0.094, b: 0.129, a: 1}
+  lineColor: {r: 0.247, g: 0.306, b: 0.4, a: 1}
+  textPrimary: {r: 0.91, g: 0.91, b: 0.898, a: 1}
+  textSecondary: {r: 0.541, g: 0.565, b: 0.6, a: 1}
+  whitePiece: {r: 0.831, g: 0.694, b: 0.478, a: 1}
+  blackPiece: {r: 0.604, g: 0.545, b: 0.769, a: 1}
+  successGreen: {r: 0.486, g: 0.698, b: 0.447, a: 1}
+  alertRed: {r: 0.839, g: 0.482, b: 0.431, a: 1}
+  iceyCyan: {r: 0.486, g: 0.718, b: 0.788, a: 1}

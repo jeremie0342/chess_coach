@@ -1,0 +1,42 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="HubPanel.uss" />
+    <ui:VisualElement name="root" class="hub-root">
+        <ui:VisualElement name="greeting-card" class="card greeting">
+            <ui:Label name="greeting-title" text="..." class="title" />
+            <ui:Label name="greeting-sub" text="" class="sub" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="stats-row" class="row">
+            <ui:VisualElement class="card stat">
+                <ui:Label name="stat-rating" text="—" class="big" />
+                <ui:Label text="Rapid ELO" class="caption" />
+            </ui:VisualElement>
+            <ui:VisualElement class="card stat">
+                <ui:Label name="stat-games7d" text="—" class="big" />
+                <ui:Label text="Parties 7 j" class="caption" />
+            </ui:VisualElement>
+            <ui:VisualElement class="card stat">
+                <ui:Label name="stat-cards" text="—" class="big" />
+                <ui:Label text="Cartes à réviser" class="caption" />
+            </ui:VisualElement>
+            <ui:VisualElement class="card stat">
+                <ui:Label name="stat-puzzles" text="—" class="big" />
+                <ui:Label text="Puzzles dus" class="caption" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="weaknesses-card" class="card">
+            <ui:Label text="Faiblesses principales" class="card-title" />
+            <ui:VisualElement name="weaknesses-list" class="list" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="actions-row" class="row actions">
+            <ui:Button name="btn-lab" text="Analyse" class="action-btn" />
+            <ui:Button name="btn-tape" text="Timeline" class="action-btn" />
+            <ui:Button name="btn-constellation" text="Constellation" class="action-btn" />
+            <ui:Button name="btn-mission" text="Mission" class="action-btn" />
+        </ui:VisualElement>
+
+        <ui:Label name="status" text="" class="status" />
+    </ui:VisualElement>
+</ui:UXML>

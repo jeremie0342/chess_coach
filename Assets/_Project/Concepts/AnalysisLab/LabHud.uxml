@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="LabHud.uss" />
+    <ui:VisualElement name="root" class="lab-root" picking-mode="Ignore">
+
+        <ui:VisualElement name="eval-bar" class="eval-bar" picking-mode="Ignore">
+            <ui:VisualElement name="eval-white" class="eval-white" />
+            <ui:VisualElement name="eval-black" class="eval-black" />
+            <ui:Label name="eval-text" text="0.0" class="eval-text" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="top" class="top" picking-mode="Ignore">
+            <ui:Label name="opening" text="..." class="opening" />
+            <ui:Label name="players" text="" class="players" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="bottom" class="bottom" picking-mode="Ignore">
+            <ui:Label name="current-move" text="" class="current-move" />
+            <ui:VisualElement name="timeline" class="timeline" />
+            <ui:Label name="help" text="← / → naviguer    Space autoplay    Esc retour" class="help" />
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

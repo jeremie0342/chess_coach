@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/Boot.unity
+    guid: 5b128d6d376ea124eaecdccf1a91bb4a
+  - enabled: 1
+    path: Assets/_Project/Scenes/Hub_LivingCoach.unity
+    guid: 791158a76ce07c4439b1b16ccc2a2b71
+  - enabled: 1
+    path: Assets/_Project/Scenes/Lab_Analysis.unity
+    guid: c15daef406a331c43b45dc6b54a82326
+  - enabled: 1
+    path: Assets/_Project/Scenes/Tape_Timeline.unity
+    guid: aebaf4e630c556440b0149f2d94e19a6
+  - enabled: 1
+    path: Assets/_Project/Scenes/Constellation.unity
+    guid: 216a6203207e0664691c5ec1dcb0118d
+  - enabled: 1
+    path: Assets/_Project/Scenes/MissionControl.unity
+    guid: c633688124807ee4cb0c8caa7a5a0752
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

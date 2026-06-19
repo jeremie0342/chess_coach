@@ -1,0 +1,64 @@
+.const-root {
+    flex-grow: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 32px;
+}
+
+.const-top {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.title {
+    color: rgb(212, 177, 122);
+    font-size: 32px;
+    -unity-font-style: bold;
+}
+
+.subtitle {
+    color: rgb(154, 139, 196);
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+.const-bottom {
+    flex-direction: row;
+    justify-content: center;
+}
+
+.help {
+    color: rgb(184, 196, 212);
+    font-size: 12px;
+}
+
+.detail-card {
+    position: absolute;
+    width: 240px;
+    background-color: rgba(20, 24, 33, 0.92);
+    border-color: rgba(212, 177, 122, 0.45);
+    border-width: 1px;
+    border-radius: 8px;
+    padding: 12px 14px;
+    transition-property: opacity;
+    transition-duration: 0.12s;
+}
+
+.dc-title {
+    color: rgb(212, 177, 122);
+    font-size: 15px;
+    -unity-font-style: bold;
+}
+
+.dc-value {
+    color: rgb(124, 183, 201);
+    font-size: 22px;
+    -unity-font-style: bold;
+    margin-top: 4px;
+}
+
+.dc-meta {
+    color: rgb(184, 196, 212);
+    font-size: 11px;
+    margin-top: 4px;
+}

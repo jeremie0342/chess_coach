@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="TapeHud.uss" />
+    <ui:VisualElement name="root" class="tape-root" picking-mode="Ignore">
+
+        <ui:VisualElement name="top" class="tape-top" picking-mode="Ignore">
+            <ui:Label name="title" text="The Tape" class="title" />
+            <ui:Label name="subtitle" text="Ta vie d'échecs" class="subtitle" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="bottom" class="tape-bottom" picking-mode="Ignore">
+            <ui:Label name="help" text="Molette / drag pour scroller   ·   Click sur une partie pour l'analyser   ·   Esc retour" class="help" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="hover-card" class="hover-card" picking-mode="Ignore">
+            <ui:Label name="hc-date" text="" class="hc-caption" />
+            <ui:Label name="hc-opening" text="" class="hc-title" />
+            <ui:Label name="hc-opponent" text="" class="hc-row" />
+            <ui:Label name="hc-result" text="" class="hc-row" />
+            <ui:Label name="hc-stats" text="" class="hc-caption" />
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

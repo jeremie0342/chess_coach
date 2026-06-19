@@ -1,0 +1,104 @@
+.lab-root {
+    flex-grow: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px;
+}
+
+.eval-bar {
+    position: absolute;
+    left: 24px;
+    top: 80px;
+    bottom: 140px;
+    width: 26px;
+    background-color: rgba(20, 24, 33, 0.85);
+    border-color: rgba(212, 177, 122, 0.30);
+    border-width: 1px;
+    border-radius: 4px;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.eval-white {
+    background-color: rgb(212, 177, 122);
+    height: 50%;
+    width: 100%;
+}
+
+.eval-black {
+    background-color: rgb(154, 139, 196);
+    height: 50%;
+    width: 100%;
+}
+
+.eval-text {
+    position: absolute;
+    bottom: -22px;
+    left: -12px;
+    width: 50px;
+    color: rgb(212, 177, 122);
+    font-size: 12px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+}
+
+.top {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.opening {
+    color: rgb(212, 177, 122);
+    font-size: 20px;
+    -unity-font-style: bold;
+}
+
+.players {
+    color: rgb(184, 196, 212);
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.bottom {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.current-move {
+    color: rgb(232, 232, 240);
+    font-size: 14px;
+    margin-bottom: 8px;
+    -unity-font-style: bold;
+}
+
+.timeline {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1500px;
+    padding: 4px 0;
+}
+
+.tl-tick {
+    width: 8px;
+    height: 14px;
+    margin: 2px 1px;
+    background-color: rgba(124, 183, 201, 0.25);
+    border-radius: 2px;
+}
+
+.tl-tick--current { background-color: rgb(212, 177, 122); }
+.tl-tick--book { background-color: rgba(124, 183, 201, 0.35); }
+.tl-tick--good { background-color: rgba(155, 200, 130, 0.7); }
+.tl-tick--inaccuracy { background-color: rgba(230, 190, 95, 0.85); }
+.tl-tick--mistake { background-color: rgba(220, 110, 80, 0.9); }
+.tl-tick--blunder { background-color: rgb(220, 60, 60); }
+.tl-tick--brilliant, .tl-tick--great { background-color: rgb(212, 177, 122); }
+
+.help {
+    color: rgb(154, 139, 196);
+    font-size: 11px;
+    margin-top: 8px;
+}

@@ -1,0 +1,96 @@
+.hub-root {
+    flex-grow: 1;
+    flex-direction: column;
+    padding: 32px;
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+
+.card {
+    background-color: rgba(20, 24, 33, 0.78);
+    border-color: rgba(212, 177, 122, 0.25);
+    border-width: 1px;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 6px 0;
+}
+
+.title {
+    color: rgb(212, 177, 122);
+    font-size: 28px;
+    -unity-font-style: bold;
+}
+
+.sub {
+    color: rgb(184, 196, 212);
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.row {
+    flex-direction: row;
+    margin-top: 8px;
+}
+
+.stat {
+    flex-grow: 1;
+    margin-right: 8px;
+    min-width: 110px;
+    align-items: center;
+}
+
+.big {
+    color: rgb(124, 183, 201);
+    font-size: 26px;
+    -unity-font-style: bold;
+}
+
+.caption {
+    color: rgb(154, 139, 196);
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+.card-title {
+    color: rgb(212, 177, 122);
+    font-size: 14px;
+    -unity-font-style: bold;
+    margin-bottom: 6px;
+}
+
+.list { flex-direction: column; }
+
+.weakness-item {
+    color: rgb(220, 220, 230);
+    font-size: 13px;
+    padding: 2px 0;
+}
+
+.actions {
+    margin-top: 14px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.action-btn {
+    flex-grow: 1;
+    margin-right: 6px;
+    height: 40px;
+    background-color: rgba(124, 183, 201, 0.12);
+    color: rgb(232, 232, 240);
+    border-color: rgb(124, 183, 201);
+    border-width: 1px;
+    border-radius: 6px;
+    font-size: 13px;
+    -unity-font-style: bold;
+}
+
+.action-btn:hover {
+    background-color: rgba(124, 183, 201, 0.28);
+}
+
+.status {
+    color: rgb(154, 139, 196);
+    font-size: 11px;
+    margin-top: 6px;
+}

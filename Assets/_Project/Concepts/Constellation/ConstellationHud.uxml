@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="ConstellationHud.uss" />
+    <ui:VisualElement name="root" class="const-root" picking-mode="Ignore">
+
+        <ui:VisualElement name="top" class="const-top" picking-mode="Ignore">
+            <ui:Label name="title" text="Constellation" class="title" />
+            <ui:Label name="subtitle" text="Ton style, tes failles, ta trajectoire" class="subtitle" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="bottom" class="const-bottom" picking-mode="Ignore">
+            <ui:Label name="help" text="Drag pour orbiter   ·   Molette pour zoomer   ·   Esc retour" class="help" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="detail-card" class="detail-card" picking-mode="Ignore">
+            <ui:Label name="dc-title" text="" class="dc-title" />
+            <ui:Label name="dc-value" text="" class="dc-value" />
+            <ui:Label name="dc-meta" text="" class="dc-meta" />
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>
