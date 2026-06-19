@@ -1,10 +1,13 @@
 # Chess Coach — Unity Frontend
 
 A 3D immersive chess training experience. This Unity 6 project is the visual
-and interactive front-end for a local AI-assisted chess coach. It connects to
-a self-hosted FastAPI backend that imports your online games, analyses them
-with Stockfish, builds your repertoire, generates puzzles from your blunders,
-and explains mistakes via a locally running LLM.
+and interactive front-end for a local AI-assisted chess coach.
+
+It connects to a self-hosted FastAPI backend that imports your online games,
+analyses them with Stockfish, builds your repertoire, generates puzzles from
+your blunders, and explains mistakes via a locally running LLM. The backend
+lives in its own repository:
+**[jeremie0342/coach_chess](https://github.com/jeremie0342/coach_chess)**.
 
 The frontend organises the experience around five distinct concepts living in
 a single Unity project, navigable from a central hub.
@@ -98,6 +101,7 @@ Assets/_Project/
 
 - Unity 6 (6000.5.0f1) or newer
 - The companion FastAPI backend running locally on `127.0.0.1:8765`
+  ([jeremie0342/coach_chess](https://github.com/jeremie0342/coach_chess))
 - Piper binary and a voice model installed under `Tools/piper/piper/`
   (Piper releases: `https://github.com/rhasspy/piper/releases`,
    voice models: `https://huggingface.co/rhasspy/piper-voices`)
